@@ -7,6 +7,8 @@ while deterministic code, not the model, decides what is allowed to run. Every
 tool call is validated, checked against policy, counted against budgets,
 optionally approved by the user, executed, and recorded.
 
+![Flutter In-App Agent Demo](https://raw.githubusercontent.com/Micheal-Hany/flutter_in_app_agent/main/flutter_in_app_agent_ui/images/README/1797235947875.png)
+
 > The model proposes. Your code disposes.
 
 ---
@@ -55,19 +57,20 @@ function running:
 
 ## Features
 
-| Area | What you get |
-| --- | --- |
-| **Tools** | Registry with exact-name matching, strict JSON Schema validation, per-tool policy, timeouts, execution caps |
-| **Policy engine** | Default deny, most restrictive rule wins, conditional rules that can only tighten, agent-level overrides |
-| **Approvals** | Bound to execution, tool and arguments hash. Single use, expiring, forgery-resistant |
-| **Prompt-injection defence** | Tool output is treated as untrusted data and taints the run; policies can react to taint |
-| **Context providers** | Expose app state (cart, profile) as read-only, policy-checked tools with field allow-lists |
-| **Budgets** | Model calls, tool calls, repeated calls, tokens, cost, result size, wall-clock time |
-| **Idempotency** | A runtime-generated key per tool call, to be enforced by your backend |
-| **Providers** | OpenAI-compatible (OpenAI, OpenRouter, Ollama, vLLM, Azure-style gateways), Groq, Gemini, Anthropic, and a scriptable `MockProvider` |
-| **Credentials** | `credentialsProvider`-style callbacks instead of hardcoded keys |
-| **Observability** | Typed event stream, execution traces, a logger, and a pluggable PII redactor |
-| **UI** (separate package) | Floating assistant, chat view, approval card, tool activity, theming and icons |
+
+| Area                         | What you get                                                                                                                        |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| **Tools**                    | Registry with exact-name matching, strict JSON Schema validation, per-tool policy, timeouts, execution caps                         |
+| **Policy engine**            | Default deny, most restrictive rule wins, conditional rules that can only tighten, agent-level overrides                            |
+| **Approvals**                | Bound to execution, tool and arguments hash. Single use, expiring, forgery-resistant                                                |
+| **Prompt-injection defence** | Tool output is treated as untrusted data and taints the run; policies can react to taint                                            |
+| **Context providers**        | Expose app state (cart, profile) as read-only, policy-checked tools with field allow-lists                                          |
+| **Budgets**                  | Model calls, tool calls, repeated calls, tokens, cost, result size, wall-clock time                                                 |
+| **Idempotency**              | A runtime-generated key per tool call, to be enforced by your backend                                                               |
+| **Providers**                | OpenAI-compatible (OpenAI, OpenRouter, Ollama, vLLM, Azure-style gateways), Groq, Gemini, Anthropic, and a scriptable`MockProvider` |
+| **Credentials**              | `credentialsProvider`-style callbacks instead of hardcoded keys                                                                     |
+| **Observability**            | Typed event stream, execution traces, a logger, and a pluggable PII redactor                                                        |
+| **UI** (separate package)    | Floating assistant, chat view, approval card, tool activity, theming and icons                                                      |
 
 ## How it works
 
@@ -116,11 +119,12 @@ and does not throw for runtime problems.
 
 ## Packages in this repository
 
-| Package | Purpose | Depends on Flutter |
-| --- | --- | --- |
-| `flutter_in_app_agent` | The runtime: tools, policies, approvals, providers, observability | No (pure Dart) |
-| `flutter_in_app_agent_ui` | Chat UI: floating host, chat view, approval card | Yes |
-| `flutter_in_app_agent_example` | A demo shop that exercises every feature (not published; see the repository) | Yes |
+
+| Package                        | Purpose                                                                      | Depends on Flutter |
+| ------------------------------ | ---------------------------------------------------------------------------- | ------------------ |
+| `flutter_in_app_agent`         | The runtime: tools, policies, approvals, providers, observability            | No (pure Dart)     |
+| `flutter_in_app_agent_ui`      | Chat UI: floating host, chat view, approval card                             | Yes                |
+| `flutter_in_app_agent_example` | A demo shop that exercises every feature (not published; see the repository) | Yes                |
 
 The core is pure Dart on purpose. It is tested with `dart test` and can run
 anywhere Dart runs.

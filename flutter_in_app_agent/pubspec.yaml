@@ -2,7 +2,7 @@ name: flutter_in_app_agent
 description: >-
   Policy-first AI agent runtime for Dart and Flutter: validated tool calls,
   user approvals, budgets, prompt-injection defence and redacted traces.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Micheal-Hany/flutter_in_app_agent
 issue_tracker: https://github.com/Micheal-Hany/flutter_in_app_agent/issues
 topics:

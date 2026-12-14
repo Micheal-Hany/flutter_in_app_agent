@@ -1,0 +1,30 @@
+name: flutter_in_app_agent_example
+description: Demo shop with an in-app assistant built on flutter_in_app_agent.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_in_app_agent: ^0.1.0
+  flutter_in_app_agent_ui: ^0.1.0
+  iconsax_flutter: ^1.0.1
+
+# The example runs against the sibling packages in this repository.
+dependency_overrides:
+  flutter_in_app_agent:
+    path: ../flutter_in_app_agent
+  flutter_in_app_agent_ui:
+    path: ../flutter_in_app_agent_ui
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

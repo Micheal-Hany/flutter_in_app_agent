@@ -1,0 +1,35 @@
+/// Policy-first, client-side in-app AI agent runtime for Flutter.
+library;
+
+export 'src/context/context_provider.dart';
+export 'src/core/agent_config.dart';
+export 'src/core/agent_event.dart';
+export 'src/core/agent_message.dart';
+export 'src/core/agent_result.dart';
+export 'src/observability/agent_logger.dart';
+export 'src/observability/execution_trace.dart';
+export 'src/observability/redactor.dart';
+export 'src/observability/trace_recorder.dart';
+export 'src/policies/approval_manager.dart';
+export 'src/policies/canonical_json.dart' show argumentsHash, canonicalJson;
+export 'src/policies/policy_conditions.dart';
+export 'src/policies/policy_engine.dart';
+export 'src/policies/tool_policy.dart';
+export 'src/providers/anthropic/anthropic_provider.dart';
+export 'src/providers/gemini/gemini_provider.dart';
+export 'src/providers/groq/groq_provider.dart';
+export 'src/providers/http/dio_json_client.dart';
+export 'src/providers/http/json_http_client.dart';
+export 'src/providers/llm_provider.dart';
+export 'src/providers/mock_provider.dart';
+export 'src/providers/openai/openai_compatible_provider.dart';
+export 'src/runtime/agent_runtime.dart';
+export 'src/runtime/cancellation_token.dart';
+export 'src/tools/agent_tool.dart';
+export 'src/tools/schema_validator.dart';
+export 'src/tools/tool_context.dart';
+export 'src/tools/tool_definition.dart';
+export 'src/tools/tool_gate.dart';
+export 'src/tools/tool_registry.dart';
+export 'src/tools/tool_rejection.dart';
+export 'src/tools/tool_result.dart';

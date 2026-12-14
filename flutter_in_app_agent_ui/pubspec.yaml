@@ -1,0 +1,27 @@
+name: flutter_in_app_agent_ui
+description: >-
+  Chat UI for flutter_in_app_agent: floating assistant, approval card, tool
+  activity, theming and custom icon sets.
+version: 0.1.0
+repository: https://github.com/Micheal-Hany/flutter_in_app_agent
+issue_tracker: https://github.com/Micheal-Hany/flutter_in_app_agent/issues
+topics:
+  - ai
+  - chat
+  - agent
+  - ui
+  - llm
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_in_app_agent: ^0.1.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter

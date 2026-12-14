@@ -1,0 +1,5 @@
+# Files that must not be published.
+pubspec_overrides.yaml
+pubspec.lock
+.dart_tool/
+build/

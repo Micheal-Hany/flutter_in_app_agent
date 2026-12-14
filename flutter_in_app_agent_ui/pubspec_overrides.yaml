@@ -1,6 +1,0 @@
-# Local development only: use the sibling core package instead of pub.dev.
-# Excluded from publishing by .pubignore. Delete this file to test against
-# the published core.
-dependency_overrides:
-  flutter_in_app_agent:
-    path: ../flutter_in_app_agent

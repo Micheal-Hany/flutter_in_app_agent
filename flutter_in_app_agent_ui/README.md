@@ -6,6 +6,8 @@ a floating assistant, the conversation, tool activity and an approval card.
 The runtime decides what the AI may do; this package shows the user what is
 happening and asks for their consent when policy requires it.
 
+![1797235947875](images/README/1797235947875.png)
+
 ## Features
 
 - **`AgentHost`**: a floating button over your app that opens a chat panel.
